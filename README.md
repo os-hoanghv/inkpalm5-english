@@ -4,6 +4,17 @@
 
 On stock firmware, the home screen (launcher) and the Moaan File Manager remain partly or fully in Chinese even when the system language is English (much of their text is hard-coded). The firmware also ships Chinese apps you cannot uninstall normally. This tool translates both apps to English, removes the Chinese apps, and replaces the useless cloud-based reading card with local reading statistics. All you need is a computer and USB debugging.
 
+## Screenshots
+
+| | Stock firmware | With inkpalm5-english |
+|---|---|---|
+| **Home screen** | ![Stock home screen: Chinese apps and a 0% card that needs a Moaan account](docs/screenshots/home-before.png) | ![Home screen in English with local reading time](docs/screenshots/home-after.png) |
+| **File Manager** | ![Stock Moaan File Manager in Chinese](docs/screenshots/filemanager-before.png) | ![Moaan File Manager in English](docs/screenshots/filemanager-after.png) |
+
+Tapping the reading card opens your local statistics and lets you set the daily goal:
+
+![Reading statistics dialog: last 7 days, daily goal, days the goal was reached this year](docs/screenshots/reading-stats.png)
+
 ## What it does
 
 - **Stock launcher in English**: home screen, settings, gestures and the other launcher screens.
@@ -101,7 +112,7 @@ Read this before running the tool. Things that can go wrong:
 - `revert` brings back the stock apps.
 - A **factory reset** erases user data, and with it every change made by this tool. The device then returns to its original firmware state.
 
-A factory reset is done from Android's settings (*Backup & reset* or *Reset options*, depending on the firmware) or from recovery mode. **It deletes all your data**, so keep it as a last resort and back up your books first.
+A factory reset is done from the stock launcher's *Settings → Factory Reset*, or from recovery mode. **It deletes all your data**, so keep it as a last resort and back up your books first.
 
 Before you start:
 - Charge the device above 50%.
